@@ -9,5 +9,37 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-041147-A3DD-FiroozbakhtTotientDigitSumTable",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "fb7be2b15fcf6b75d067d4f5ccf2918e6372c5f78d7f3eb135ab073a40c0e895",
+      "source": {
+        "revision": "698147601e5f94dee47909c55af2bdc2a38509f8",
+        "path": "README.md",
+        "sha256": "6c0923af330327ba9b743741de8e53b0796c3ad3ac7db3a8881955721c3a7cdb",
+        "authors": [
+          "Farideh Firoozbakht",
+          "Sean A. Irvine",
+          "Donovan Johnson",
+          "Amiram Eldar",
+          "Jud McCranie"
+        ],
+        "locator": "Farideh Firoozbakht, OEIS A140173, revision twenty four, lines two through five and line seven, the printed list and its continuation through the thirty sixth term.",
+        "prior_credit": "Farideh Firoozbakht listed the first twelve terms. Sean A. Irvine supplied terms thirteen through nineteen and Donovan Johnson terms twenty through twenty five. Amiram Eldar supplied term twenty six and the extended table using data from Jud McCranie."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $k$, let $\\sigma(k)$ be the sum of all its positive divisors, $\\varphi(k)$ the number of integers in $\\{1,\\ldots,k\\}$ coprime to $k$, and $s(k)$ the sum of its decimal digits. Consider the equation\n$$\\sigma(k)=\\varphi(k)s(k).$$\n\nThe first $36$ positive solutions in increasing order are\n\n$1, 6, 3720$  \n$25080, 237000, 353430$  \n$1201560, 1402440, 2104440$  \n$2147040, 4140360, 22007160$  \n$60035220, 104370420, 110095020$  \n$136222020, 402500280, 2203551000$  \n$2223003120, 8720021310, 35590401000$  \n$110232105060, 116046010080, 212062116000$  \n$440401221000, 2181301242120, 2207004111000$  \n$2270271003000, 10010217500010, 23131700111520$  \n$42210372204000, 104024021310000, 132021131044320$  \n$140403112103100, 150350221203000, 241031822031000$",
+          "title": "First integers whose divisor sum equals their totient times their digit sum",
+          "value": "This asks for the exact initial list, including the exclusion of every unlisted integer up to the last displayed value."
+        },
+        "zh": {
+          "statement": "对正整数 $k$，记 $\\sigma(k)$ 为它的全部正约数之和，$\\varphi(k)$ 为 $\\{1,\\ldots,k\\}$ 中与 $k$ 互素的整数个数，$s(k)$ 为它的十进制数位和。考虑方程\n$$\\sigma(k)=\\varphi(k)s(k).$$\n\n从小到大排列，前 $36$ 个正整数解依次如下。\n\n$1, 6, 3720$  \n$25080, 237000, 353430$  \n$1201560, 1402440, 2104440$  \n$2147040, 4140360, 22007160$  \n$60035220, 104370420, 110095020$  \n$136222020, 402500280, 2203551000$  \n$2223003120, 8720021310, 35590401000$  \n$110232105060, 116046010080, 212062116000$  \n$440401221000, 2181301242120, 2207004111000$  \n$2270271003000, 10010217500010, 23131700111520$  \n$42210372204000, 104024021310000, 132021131044320$  \n$140403112103100, 150350221203000, 241031822031000$",
+          "title": "约数和等于欧拉函数值与数位和之积的首批正整数",
+          "value": "这里要核验完整初表，包括排除截至表中末项的一切未列整数。"
+        }
+      }
+    }
+  }
 }
