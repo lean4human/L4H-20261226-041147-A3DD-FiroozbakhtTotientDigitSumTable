@@ -12,22 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "fb7be2b15fcf6b75d067d4f5ccf2918e6372c5f78d7f3eb135ab073a40c0e895",
-      "source": {
-        "revision": "698147601e5f94dee47909c55af2bdc2a38509f8",
-        "path": "README.md",
-        "sha256": "6c0923af330327ba9b743741de8e53b0796c3ad3ac7db3a8881955721c3a7cdb",
-        "authors": [
-          "Farideh Firoozbakht",
-          "Sean A. Irvine",
-          "Donovan Johnson",
-          "Amiram Eldar",
-          "Jud McCranie"
-        ],
-        "locator": "Farideh Firoozbakht, OEIS A140173, revision twenty four, lines two through five and line seven, the printed list and its continuation through the thirty sixth term.",
-        "prior_credit": "Farideh Firoozbakht listed the first twelve terms. Sean A. Irvine supplied terms thirteen through nineteen and Donovan Johnson terms twenty through twenty five. Amiram Eldar supplied term twenty six and the extended table using data from Jud McCranie."
-      },
       "reading": {
         "en": {
           "statement": "For a positive integer $k$, let $\\sigma(k)$ be the sum of all its positive divisors, $\\varphi(k)$ the number of integers in $\\{1,\\ldots,k\\}$ coprime to $k$, and $s(k)$ the sum of its decimal digits. Consider the equation\n$$\\sigma(k)=\\varphi(k)s(k).$$\n\nThe first $36$ positive solutions in increasing order are\n\n$1, 6, 3720$  \n$25080, 237000, 353430$  \n$1201560, 1402440, 2104440$  \n$2147040, 4140360, 22007160$  \n$60035220, 104370420, 110095020$  \n$136222020, 402500280, 2203551000$  \n$2223003120, 8720021310, 35590401000$  \n$110232105060, 116046010080, 212062116000$  \n$440401221000, 2181301242120, 2207004111000$  \n$2270271003000, 10010217500010, 23131700111520$  \n$42210372204000, 104024021310000, 132021131044320$  \n$140403112103100, 150350221203000, 241031822031000$",
@@ -39,7 +23,47 @@
           "title": "约数和等于欧拉函数值与数位和之积的首批正整数",
           "value": "这里要核验完整初表，包括排除截至表中末项的一切未列整数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "One is included. Zero is excluded by the equation predicate. The upper endpoint is the last entry in the linked table.",
+        "correspondence": {
+          "conclusion": "Exactly the thirty six listed values solve the equation in this interval.",
+          "correspondence": "The totient counts coprime residues from zero up to but excluding the input. This has the same count as representatives from one through the input, including at one. Digit order does not affect addition. The finite set of divisors contains each divisor once.",
+          "definitions": "Positive integers in ordinary base ten. Sum every positive divisor, including the integer itself.",
+          "hypotheses": "Positive integers up to and including the last listed integer.",
+          "reviewer": "site-review-S9XcvGL_PdNDjmeHVwwtAHQWH_PPh5xpHSVn4fLW44g",
+          "scope": "One is included. Zero is excluded by the equation predicate. The upper endpoint is the last entry in the linked table.",
+          "source_statement": "For a positive integer $k$, let $\\sigma(k)$ be the sum of all its positive divisors, $\\varphi(k)$ the number of integers in $\\{1,\\ldots,k\\}$ coprime to $k$, and $s(k)$ the sum of its decimal digits. Consider the equation\n$$\\sigma(k)=\\varphi(k)s(k).$$\n\nThe first $36$ positive solutions in increasing order are\n\n$1, 6, 3720$  \n$25080, 237000, 353430$  \n$1201560, 1402440, 2104440$  \n$2147040, 4140360, 22007160$  \n$60035220, 104370420, 110095020$  \n$136222020, 402500280, 2203551000$  \n$2223003120, 8720021310, 35590401000$  \n$110232105060, 116046010080, 212062116000$  \n$440401221000, 2181301242120, 2207004111000$  \n$2270271003000, 10010217500010, 23131700111520$  \n$42210372204000, 104024021310000, 132021131044320$  \n$140403112103100, 150350221203000, 241031822031000$"
+        },
+        "dependencies": "Positive divisors, Euler totient, decimal digits, sums, list membership and natural divisibility.",
+        "domains": "Positive integers in ordinary base ten. Sum every positive divisor, including the integer itself.",
+        "evidence": {
+          "audit_sha256": "f1ba458c733ec099238b2f72a09a3f2807888d7225da63d16c030726cb5bf55f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c0d972af01487f209f0e55b7a2449df9a94fbcf4a92a96e6a5f304deb9a3b68d"
+        },
+        "nonvacuity": "At 237000 the divisor sum is 748800 and the totient is 62400. The digit sum is twelve.",
+        "preparer": "site-publication-698147601e5f94dee47909c55af2bdc2a38509f8",
+        "reviewer": "site-review-S9XcvGL_PdNDjmeHVwwtAHQWH_PPh5xpHSVn4fLW44g",
+        "source_sha256": "6c0923af330327ba9b743741de8e53b0796c3ad3ac7db3a8881955721c3a7cdb",
+        "target_digest": "fb7be2b15fcf6b75d067d4f5ccf2918e6372c5f78d7f3eb135ab073a40c0e895"
+      },
+      "source": {
+        "authors": [
+          "Farideh Firoozbakht",
+          "Sean A. Irvine",
+          "Donovan Johnson",
+          "Amiram Eldar",
+          "Jud McCranie"
+        ],
+        "locator": "Farideh Firoozbakht, OEIS A140173, revision twenty four, lines two through five and line seven, the printed list and its continuation through the thirty sixth term.",
+        "path": "README.md",
+        "prior_credit": "Farideh Firoozbakht listed the first twelve terms. Sean A. Irvine supplied terms thirteen through nineteen and Donovan Johnson terms twenty through twenty five. Amiram Eldar supplied term twenty six and the extended table using data from Jud McCranie.",
+        "revision": "698147601e5f94dee47909c55af2bdc2a38509f8",
+        "sha256": "6c0923af330327ba9b743741de8e53b0796c3ad3ac7db3a8881955721c3a7cdb"
+      },
+      "state": "ready",
+      "target_digest": "fb7be2b15fcf6b75d067d4f5ccf2918e6372c5f78d7f3eb135ab073a40c0e895"
     }
   }
 }
